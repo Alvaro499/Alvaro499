@@ -69,5 +69,5 @@ Repository: https://github.com/Alvaro499/LaberintoLibros_2023
 
 ## Contact
 
-- LinkedIn: (add your link)
+- LinkedIn: linkedin.com/in/alvaro-siles-quesada-731a8b217
 - Portfolio: https://alvaro-siles-my-portfolio.vercel.app/#me
